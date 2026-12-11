@@ -18,6 +18,7 @@
   <Script file="petHealth.lua" />
   <Script file="minimap.lua" />
   <Script file="monitors.lua" />
+  <Script file="nameSources.lua" />
   <Script file="navigation.lua" />
   <Script file="objects.lua" />
   <Script file="operators.lua" />

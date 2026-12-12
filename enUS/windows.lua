@@ -97,6 +97,13 @@ L["Group search blocked, reload to search again"] = true
 --Loot
 L["Loot"] = true
 L["No loot."] = true
+L["Roll Started"] = true
+L["Announce Roll Choice"] = true
+L["Roll Winner"] = true
+L["Need"] = true
+L["Greed"] = true
+L["Transmog"] = true
+L["Pass"] = true
 
 --Macros
 L["Macros"] = true

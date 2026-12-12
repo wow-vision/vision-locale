@@ -133,6 +133,13 @@ L["Group search blocked, reload to search again"] = "Gruppensuche blockiert, zum
 --Loot
 L["Loot"] = "Beute"
 L["No loot."] = "Keine Beute."
+L["Roll Started"] = "Würfeln gestartet"
+L["Announce Roll Choice"] = "Gewählten Wurf ansagen"
+L["Roll Winner"] = "Gewinner des Wurfs"
+L["Need"] = "Bedarf"
+L["Greed"] = "Gier"
+L["Transmog"] = "Transmog"
+L["Pass"] = "Passen"
 
 --Macros
 L["Macros"] = "Makros"

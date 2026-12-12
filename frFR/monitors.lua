@@ -107,6 +107,7 @@ L["%d seconds"] = "%d secondes"
 L["%d minutes %d seconds"] = "%d minutes %d secondes"
 L["No essential or utility spells"] = "Aucun sort essentiel ou utilitaire"
 L["No spells with cooldowns"] = "Aucun sort avec temps de recharge"
+L["Hide Other Ranks"] = "Masquer les autres rangs"
 L["Speak Tracked Cooldowns"] = "Annoncer les temps de recharge suivis"
 L["No tracked cooldowns"] = "Aucun temps de recharge suivi"
 

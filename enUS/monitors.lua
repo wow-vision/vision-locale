@@ -106,6 +106,7 @@ L["%d seconds"] = true
 L["%d minutes %d seconds"] = true
 L["No essential or utility spells"] = true
 L["No spells with cooldowns"] = true
+L["Hide Other Ranks"] = true
 L["Speak Tracked Cooldowns"] = true
 L["No tracked cooldowns"] = true
 

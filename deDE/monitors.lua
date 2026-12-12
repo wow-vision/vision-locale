@@ -100,6 +100,7 @@ L["%d seconds"] = "%d Sekunden"
 L["%d minutes %d seconds"] = "%d Minuten %d Sekunden"
 L["No essential or utility spells"] = "Keine essenziellen oder Hilfszauber"
 L["No spells with cooldowns"] = "Keine Zauber mit Abklingzeit"
+L["Hide Other Ranks"] = "Andere Ränge ausblenden"
 L["Speak Tracked Cooldowns"] = "Verfolgte Abklingzeiten ansagen"
 L["No tracked cooldowns"] = "Keine verfolgten Abklingzeiten"
 

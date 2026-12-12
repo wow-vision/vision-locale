@@ -98,6 +98,13 @@ L["Group search blocked, reload to search again"] = "Recherche de groupe bloqué
 --Loot
 L["Loot"] = "Butin"
 L["No loot."] = "Aucun butin."
+L["Roll Started"] = "Jet de dés commencé"
+L["Announce Roll Choice"] = "Annoncer le jet choisi"
+L["Roll Winner"] = "Gagnant du jet"
+L["Need"] = "Besoin"
+L["Greed"] = "Cupidité"
+L["Transmog"] = "Transmogrification"
+L["Pass"] = "Passer"
 
 --Macros
 L["Macros"] = "Macros"

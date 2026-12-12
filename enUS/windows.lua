@@ -7,6 +7,16 @@ L["Bottom Left Bar"] = true
 L["Bottom Right Bar"] = true
 L["Right Bar"] = true
 L["Right Bar 2"] = true
+L["Action Bar 6"] = true
+L["Action Bar 7"] = true
+L["Action Bar 8"] = true
+L["Totem Bar"] = true
+L["Choose Totem"] = true
+L["No Totem"] = true
+L["Earth"] = true
+L["Fire"] = true
+L["Water"] = true
+L["Air"] = true
 L["Pet Bar"] = true
 L["Stance Bar"] = true
 

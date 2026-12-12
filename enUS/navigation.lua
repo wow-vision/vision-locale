@@ -369,6 +369,10 @@ L["Your floor is not clear here. Choose your start."] = true
 L["no entry"] = true
 L["unreachable"] = true
 
+-- The route to the nearest quest objective (core/navigation/targetRoute.lua)
+L["Start Route to the Nearest Quest Objective"] = true
+L["No quest objective to walk to"] = true
+
 -- what the player bumps into (bumps.lua)
 L["Name What I Bump Into"] = true
 L["wall"] = true

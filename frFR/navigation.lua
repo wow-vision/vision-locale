@@ -370,6 +370,10 @@ L["Your floor is not clear here. Choose your start."] = "Ton étage n'est pas cl
 L["no entry"] = "aucun point d'entrée"
 L["unreachable"] = "inaccessible"
 
+-- The route to the nearest quest objective (core/navigation/targetRoute.lua)
+L["Start Route to the Nearest Quest Objective"] = "Démarrer l'itinéraire vers l'objectif de quête le plus proche"
+L["No quest objective to walk to"] = "Aucun objectif de quête où aller"
+
 -- what the player bumps into (bumps.lua)
 L["Name What I Bump Into"] = "Nommer ce que je heurte"
 L["wall"] = "mur"

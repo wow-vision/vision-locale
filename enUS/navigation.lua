@@ -404,3 +404,6 @@ L["Delete %s?"] = true
 L["Deleted"] = true
 L["The map here is not known"] = true
 L["The map here is not known, nothing saved"] = true
+L["Switch Between WowNav and Classic Routes"] = true
+L["WowNav routes"] = true
+L["Classic routes"] = true

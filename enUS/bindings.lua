@@ -27,6 +27,9 @@ L["Previous Tooltip Block"] = true
 L["Next Tooltip Block"] = true
 L["Read Tooltip Left"] = true
 L["Read Tooltip Right"] = true
+L["Announce Vendor Price per Item"] = true
+L["No vendor price"] = true
+L["No item"] = true
 L["Destroy Cursor Item"] = true
 
 L["Previous Buffer Item"] = true

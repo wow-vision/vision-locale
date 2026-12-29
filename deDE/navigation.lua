@@ -99,6 +99,10 @@ L["Ignore Jumps"] = "Sprünge ignorieren"
 L["Delay (milliseconds)"] = "Verzögerung (Millisekunden)"
 L["Turn to Waypoint"] = "Zum Wegpunkt drehen"
 L["Turning is not available here"] = "Drehen ist hier nicht möglich"
+-- The autopilot (core/navigation/maps/autopilot.lua)
+L["Toggle Autopilot"] = "Autopilot ein- oder ausschalten"
+L["Autopilot on"] = "Autopilot an"
+L["Autopilot off"] = "Autopilot aus"
 -- Turn to a unit (core/navigation/maps/turnToUnit.lua)
 L["Turn to Target"] = "Zum Ziel drehen"
 L["Turn to Focus"] = "Zum Fokus drehen"

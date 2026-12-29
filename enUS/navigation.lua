@@ -96,6 +96,10 @@ L["Ignore Jumps"] = true
 L["Delay (milliseconds)"] = true
 L["Turn to Waypoint"] = true
 L["Turning is not available here"] = true
+-- The autopilot (core/navigation/maps/autopilot.lua)
+L["Toggle Autopilot"] = true
+L["Autopilot on"] = true
+L["Autopilot off"] = true
 -- Turn to a unit (core/navigation/maps/turnToUnit.lua)
 L["Turn to Target"] = true
 L["Turn to Focus"] = true
